@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Hager Hany, AI engineer</title>
+<meta name="claude:search" content="Personal portfolio of Hager Hany, an AI engineer working in machine learning, NLP and computer vision. Visitors can filter her projects by field and read about her experience, skills and awards. Large type with a yellow object-detection box around her name.">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,800&family=Figtree:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f7;--card:#fff;--ink:#141a3a;--soft:#4d5578;--line:#cdd3e4;--blue:#2b45d4;--on:#fff;--sign:#ffc21a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#10142b;--card:#181e3d;--ink:#eef0fb;--soft:#aab2d5;--line:#303864;--blue:#93a4ff;--on:#10142b}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#10142b;--card:#181e3d;--ink:#eef0fb;--soft:#aab2d5;--line:#303864;--blue:#93a4ff;--on:#10142b}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:env(safe-area-inset-top,0px)}
+body{background:var(--bg);color:var(--ink);font:400 1.05rem/1.6 Figtree,system-ui,sans-serif}
+main{max-width:62rem;margin:auto;padding:1.5rem 1.25rem 4rem}
+h1,h2,h3{font-family:"Bricolage Grotesque",system-ui,sans-serif;line-height:1.1}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+nav{display:flex;gap:1.25rem;flex-wrap:wrap;justify-content:flex-end}
+header{padding:4rem 0 3rem}
+.detect{display:inline-block;position:relative;border:3px solid var(--sign);padding:.6rem 1rem;margin-top:1.6rem}
+.detect span{position:absolute;left:-3px;bottom:100%;background:var(--sign);color:#141a3a;font-weight:600;font-size:.9rem;padding:.1rem .6rem}
+h1{font-size:clamp(3rem,13vw,7.5rem);font-weight:800;letter-spacing:-.03em}
+header p{max-width:36rem;font-size:1.25rem;margin:1.5rem 0;color:var(--soft)}
+.btn{display:inline-block;padding:.7rem 1.2rem;border:2px solid var(--blue);border-radius:6px;font-weight:600;text-decoration:none;margin:0 .5rem .5rem 0}
+.fill{background:var(--blue);color:var(--on)}
+section{padding-top:3.5rem}
+h2{font-size:2.2rem;margin-bottom:1.25rem}
+button{font:600 1rem Figtree,system-ui,sans-serif;background:none;color:var(--ink);border:1px solid var(--line);border-radius:99px;padding:.4rem 1rem;margin:0 .4rem .5rem 0;cursor:pointer}
+button[aria-pressed="true"]{background:var(--sign);border-color:var(--sign);color:#141a3a}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,18rem),1fr));gap:1rem;margin-top:1rem}
+article{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:1.25rem}
+article h3{font-size:1.3rem;margin-bottom:.5rem}
+article small{display:block;color:var(--soft);margin-top:.75rem}
+.big{grid-column:1/-1;border:3px solid var(--sign)}
+[hidden]{display:none}
+.row{display:grid;grid-template-columns:12rem 1fr;gap:.5rem 1.5rem;border-top:1px solid var(--line);padding:1.25rem 0}
+.row>span{color:var(--soft)}
+@media(max-width:36rem){.row{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<main>
+<nav><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+<header>
+<div class="detect"><span>AI engineer</span><h1>Hager Hany</h1></div>
+<p>I build end-to-end AI systems, from RAG assistants and sales forecasting to computer vision running on a Raspberry Pi.</p>
+<a class="btn fill" href="#projects">See my projects</a><a class="btn" href="#contact">Contact me</a>
+</header>
+
+<section id="projects">
+<h2>Projects</h2>
+<div id="filters"></div>
+<div class="grid" id="list"></div>
+</section>
+
+<section id="experience">
+<h2>Experience</h2>
+<div class="row"><span>Aug 2026 – present</span><div><h3>AI Intern, BBI</h3>Machine learning and generative AI applications in Dataiku, plus a procurement AI assistant on Azure.</div></div>
+<div class="row"><span>Mar 2025 – present</span><div><h3>Software Engineer, KHSH</h3>I own software development for a GIS-based brand expansion planning platform, including its website and map features.</div></div>
+<div class="row"><span>Aug – Sep 2026</span><div><h3>AI Intern, RTG</h3>RAG architecture and ML fundamentals, applied in a nutrition facts builder.</div></div>
+<div class="row"><span>Jul 2025 – Jul 2026</span><div><h3>AI Engineer, GCSSD</h3>Predictive models on business data, a 2026 net sales forecast and a customer recommendation system.</div></div>
+</section>
+
+<section id="skills">
+<h2>Skills</h2>
+<div class="row"><span>Programming and tools</span><div>Python, C++, Java, SQL, FastAPI, PostgreSQL, Docker, Streamlit, Flutter, HTML, Assembly, Git, Dataiku</div></div>
+<div class="row"><span>Machine learning and AI</span><div>scikit-learn, TensorFlow, PyTorch, YOLOv5, OpenCV, Hugging Face, LoRA, LLaMA, LangChain, LangGraph, MCP, Qdrant, ViT, Swin, Azure OpenAI, Azure AI Search, Azure Document Intelligence</div></div>
+<div class="row"><span>Data and visualization</span><div>Pandas, NumPy, Matplotlib, Seaborn</div></div>
+<div class="row"><span>Education</span><div>B.Sc. Computer and Communication Engineering, Benha University, 2025</div></div>
+<div class="row"><span>Award</span><div>IEEE YESIST12 2025 finalist in Malaysia: top 30 of 1,000+ teams</div></div>
+<div class="row"><span>Courses</span><div>Data Science and AI Diploma (Machinfy), Generative AI Diploma (Route), Dataiku certificates, NLP with Classification and Vector Spaces (DeepLearning.AI), AI Camp NLP, RAG and LLM courses, English course (English Capsules)</div></div>
+</section>
+
+<section id="contact">
+<h2>Let’s work together</h2>
+<a class="btn fill" href="mailto:Hager.hany236@gmail.com">Hager.hany236@gmail.com</a>
+<a class="btn" href="https://linkedin.com/in/hager-hany-b852271b5" target="_blank" rel="noopener">LinkedIn</a>
+<a class="btn" href="tel:+201152973711">+20 115 297 3711</a>
+</section>
+</main>
+<script>
+const P=[
+["Driver assistance system (ADAS)","Vision","Graduation project, graded A+. Object detection, sensor fusion and blind-spot monitoring on Raspberry Pi and Arduino, with custom-trained YOLOv5 models for signs and potholes.","YOLOv5, Raspberry Pi, Arduino",1],
+["SecureDesk AI","GenAI","Secure multi-tenant IT assistant with cited, permission-aware answers.","LangGraph, Qdrant, MCP, FastAPI, Docker"],
+["Procurement AI assistant","GenAI","Validates purchase requests, answers policy questions and extracts vendor data.","Azure OpenAI, AI Search, Document Intelligence"],
+["Nutrition facts builder","GenAI","Takes meal ingredients or an image and returns nutrition values with sources.","OpenAI API, FAISS, FastAPI"],
+["Hotel booking agent","GenAI","Collects guest requirements in conversation and handles the booking.","Groq, Llama 3.3 70B"],
+["Automated CV screening","GenAI","Reads incoming CVs and evaluates them against job requirements.","n8n"],
+["LLM fine-tuning","GenAI","Adapted a language model to a specific task with parameter-efficient training.","LLaMA, LoRA"],
+["Invoice OCR","Vision","Turns invoice images into structured fields.","OCR"],
+["Tour guide recommender","Machine learning","Matches travelers with the most suitable guide using AI and rules.","Hybrid recommender"],
+["House price and ad-click prediction","Machine learning","Regression and classification with preprocessing and evaluation.","Supervised learning"],
+["Email spam filtering","Machine learning","Classifies emails as spam or legitimate from their text.","Text classification"],
+["Mall customer segmentation","Machine learning","Groups customers by shared traits to support marketing.","K-means, hierarchical clustering"],
+["Text classification pipeline","Machine learning","Preprocessing, training and evaluation for text.","Naïve Bayes"],
+["Smile detection","Vision","Detects faces and smiles in images or video.","OpenCV"],
+["Cat and dog classifier","Vision","Tells cats from dogs in images.","CNN"]];
+const list=document.getElementById("list"),bar=document.getElementById("filters");
+list.innerHTML=P.map(p=>`<article data-c="${p[1]}" class="${p[4]?"big":""}"><h3>${p[0]}</h3><p>${p[2]}</p><small>${p[3]}</small></article>`).join("");
+["All","GenAI","Vision","Machine learning"].forEach((c,i)=>{
+const b=document.createElement("button");b.textContent=c;b.setAttribute("aria-pressed",!i);
+b.onclick=()=>{[...bar.children].forEach(x=>x.setAttribute("aria-pressed",x===b));[...list.children].forEach(a=>a.hidden=c!=="All"&&a.dataset.c!==c)};
+bar.append(b)});
+</script>
+</body>
+</html>
